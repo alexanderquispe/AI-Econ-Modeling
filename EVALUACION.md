@@ -63,7 +63,7 @@ Promedio del grupo por criterio, sobre 53 repositorios calificados:
 | G. Por encima del piso | 62 % | 33 |
 | E. Presentación | 60 % | 14 |
 | A2. Flujo de trabajo | 56 % | 12 |
-| **C1. `prompts.md` en crudo** | **47 %** | **25 (28 en cero)** |
+| **C1. `prompts.md` en crudo** | **49 %** | **26 (27 en cero)** |
 
 ### Los errores más frecuentes
 

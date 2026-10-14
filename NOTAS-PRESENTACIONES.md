@@ -1,6 +1,6 @@
 # Notas — exposición de tema, presentación final y participaciones
 
-**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 7 de octubre de 2026
+**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 14 de octubre de 2026
 
 Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https://github.com/alexanderquispe/AI-Econ-Modeling/issues/7). Fechas y turnos: [PRESENTATIONS.md](PRESENTATIONS.md). Las notas de los repositorios 2–6 y del control de lectura están en [NOTAS.md](NOTAS.md).
 
@@ -12,13 +12,13 @@ Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https:/
 | Barraza Ratachi, John Svante | 16 oct |  | 13 nov |  |
 | Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct |  |
 | Espinoza Huallpa, Yanira Maritza | 16 oct |  | 18 nov |  |
-| Galarza Chumbe, Fabián Matías | 14 oct |  | 11 nov |  |
+| Galarza Chumbe, Fabián Matías | 14 oct | **14** | 11 nov |  |
 | Gómez Puicán, Carlos Junior | 16 oct |  | 13 nov |  |
-| Grados Taco, William Brandon | 9 oct |  | 6 nov |  |
-| Mamani Vila, Dafne Andrea | 9 oct |  | 4 nov |  |
-| Olano Silva Nevado, David Julio | 9 oct |  | 4 nov |  |
-| Roque Tinta, Isis Milagros | 14 oct |  | 6 nov |  |
-| Saco Alvarado, Gabriel Andreas | 14 oct |  | 11 nov |  |
+| Grados Taco, William Brandon | 9 oct | **14** | 6 nov |  |
+| Mamani Vila, Dafne Andrea | 9 oct | no se presentó | 4 nov |  |
+| Olano Silva Nevado, David Julio | 9 oct | **14** | 4 nov |  |
+| Roque Tinta, Isis Milagros | 14 oct | **15** | 6 nov |  |
+| Saco Alvarado, Gabriel Andreas | 14 oct | **15** | 11 nov |  |
 | Vásquez García, Sofía Belén | 7 oct | **12** | 28 oct |  |
 | Ventura Meza, Alejandro Leone | 7 oct | **14** | 30 oct |  |
 
@@ -30,15 +30,15 @@ Número de intervenciones registradas en cada sesión. Del 7 al 16 de octubre so
 
 | Estudiante | 7 oct | 9 oct | 14 oct | 16 oct | 28 oct | 30 oct | 4 nov | 6 nov | 11 nov | 13 nov | 18 nov | **Total** |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Arriola Montenegro, Manuel Alfredo |  |  |  |  |  |  |  |  |  |  |  | **0** |
-| Barraza Ratachi, John Svante |  |  |  |  |  |  |  |  |  |  |  | **0** |
-| Chávez Unyen, Alvaro Marcelo |  |  |  |  |  |  |  |  |  |  |  | **0** |
+| Arriola Montenegro, Manuel Alfredo |  | 1 | 2 |  |  |  |  |  |  |  |  | **3** |
+| Barraza Ratachi, John Svante |  |  | 1 |  |  |  |  |  |  |  |  | **1** |
+| Chávez Unyen, Alvaro Marcelo |  |  | 1 |  |  |  |  |  |  |  |  | **1** |
 | Espinoza Huallpa, Yanira Maritza |  |  |  |  |  |  |  |  |  |  |  | **0** |
 | Galarza Chumbe, Fabián Matías |  |  |  |  |  |  |  |  |  |  |  | **0** |
-| Gómez Puicán, Carlos Junior |  |  |  |  |  |  |  |  |  |  |  | **0** |
+| Gómez Puicán, Carlos Junior |  | 1 |  |  |  |  |  |  |  |  |  | **1** |
 | Grados Taco, William Brandon |  |  |  |  |  |  |  |  |  |  |  | **0** |
 | Mamani Vila, Dafne Andrea |  |  |  |  |  |  |  |  |  |  |  | **0** |
-| Olano Silva Nevado, David Julio |  |  |  |  |  |  |  |  |  |  |  | **0** |
+| Olano Silva Nevado, David Julio |  |  | 1 |  |  |  |  |  |  |  |  | **1** |
 | Roque Tinta, Isis Milagros |  |  |  |  |  |  |  |  |  |  |  | **0** |
 | Saco Alvarado, Gabriel Andreas | 1 |  |  |  |  |  |  |  |  |  |  | **1** |
 | Vásquez García, Sofía Belén |  |  |  |  |  |  |  |  |  |  |  | **0** |

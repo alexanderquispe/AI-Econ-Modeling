@@ -1,6 +1,6 @@
 # Notas — repositorios 2–6 y control de lectura
 
-**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 28 de septiembre de 2026
+**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 13 de octubre de 2026
 
 Escala 0–20. Cómo se evaluó, qué se penalizó y dónde se perdieron más puntos:
 [EVALUACION.md](EVALUACION.md).
@@ -17,7 +17,7 @@ Escala 0–20. Cómo se evaluó, qué se penalizó y dónde se perdieron más pu
 | Mamani Vila, Dafne Andrea | 0 | 0 | 0 | 0 | 0 | 0.0 | **0.0** | **0** |
 | Olano Silva Nevado, David Julio | 0 | 9 | 9 | 13 | 16 | 9.4 | **11.4** | **19** |
 | Roque Tinta, Isis Milagros | 12 | 10 | 11 | 11 | 8 | 10.4 | **12.4** | **14** |
-| Saco Alvarado, Gabriel Andreas | 16 | 12 | 14 | 18 | 13 | 14.6 | **16.6** | **19** |
+| Saco Alvarado, Gabriel Andreas | 16 | 14 | 15 | 18 | 13 | 15.2 | **17.2** | **19** |
 | Vásquez García, Sofía Belén | 14 | 8 | 12 | 19 | 17 | 14.0 | **16.0** | **16** |
 | Ventura Meza, Alejandro Leone | 0 | 7 | 4 | 8 | 19 | 7.6 | **9.6** | **18** |
 
