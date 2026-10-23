@@ -11,7 +11,7 @@ Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https:/
 | Arriola Montenegro, Manuel Alfredo | 7 oct | **15** | 30 oct |  |
 | Barraza Ratachi, John Svante | 16 oct | **14** | 13 nov |  |
 | Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct |  |
-| Espinoza Huallpa, Yanira Maritza | 16 oct |  | 18 nov |  |
+| Espinoza Huallpa, Yanira Maritza | 16 oct | no se presentó | 18 nov |  |
 | Galarza Chumbe, Fabián Matías | 14 oct | **14** | 11 nov |  |
 | Gómez Puicán, Carlos Junior | 16 oct | **14** | 13 nov |  |
 | Grados Taco, William Brandon | 9 oct | **14** | 6 nov |  |
