@@ -1,6 +1,6 @@
 # Notas — exposición de tema, presentación final y participaciones
 
-**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 23 de octubre de 2026
+**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 4 de noviembre de 2026
 
 Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https://github.com/alexanderquispe/AI-Econ-Modeling/issues/7). Fechas y turnos: [PRESENTATIONS.md](PRESENTATIONS.md). Las notas de los repositorios 2–6 y del control de lectura están en [NOTAS.md](NOTAS.md).
 
@@ -8,18 +8,18 @@ Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https:/
 
 | Estudiante | Fecha | **Exposición de tema** | Fecha | **Presentación final** |
 |---|---|---|---|---|
-| Arriola Montenegro, Manuel Alfredo | 7 oct | **15** | 30 oct |  |
+| Arriola Montenegro, Manuel Alfredo | 7 oct | **15** | 30 oct | **18** |
 | Barraza Ratachi, John Svante | 16 oct | **14** | 13 nov |  |
-| Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct |  |
-| Espinoza Huallpa, Yanira Maritza | 16 oct | no se presentó | 18 nov |  |
+| Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct | **18** |
+| Espinoza Huallpa, Yanira Maritza | 16 oct | no se presentó | 20 nov |  |
 | Galarza Chumbe, Fabián Matías | 14 oct | **14** | 11 nov |  |
 | Gómez Puicán, Carlos Junior | 16 oct | **14** | 13 nov |  |
 | Grados Taco, William Brandon | 9 oct | **14** | 6 nov |  |
-| Mamani Vila, Dafne Andrea | 9 oct | no se presentó | 4 nov |  |
-| Olano Silva Nevado, David Julio | 9 oct | **14** | 4 nov |  |
+| Mamani Vila, Dafne Andrea | 9 oct | no se presentó | 20 nov |  |
+| Olano Silva Nevado, David Julio | 9 oct | **14** | 4 nov | **18** |
 | Roque Tinta, Isis Milagros | 14 oct | **15** | 6 nov |  |
 | Saco Alvarado, Gabriel Andreas | 14 oct | **15** | 11 nov |  |
-| Vásquez García, Sofía Belén | 7 oct | **12** | 28 oct |  |
+| Vásquez García, Sofía Belén | 7 oct | **12** | 28 oct | **17** |
 | Ventura Meza, Alejandro Leone | 7 oct | **14** | 30 oct |  |
 
 Una nota en blanco significa que esa exposición todavía no ocurre.
