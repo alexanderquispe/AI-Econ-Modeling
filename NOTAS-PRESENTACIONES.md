@@ -1,4 +1,4 @@
-# Notas — exposición de tema, presentación final y participaciones
+# Notas — exposición de tema, presentación final, paper final y participaciones
 
 **Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 30 de noviembre de 2026
 
@@ -6,23 +6,23 @@ Escala 0–20. Qué se entrega en cada exposición y cuándo: [issue #7](https:/
 
 ## Exposiciones
 
-| Estudiante | Fecha | **Exposición de tema** | Fecha | **Presentación final** |
-|---|---|---|---|---|
-| Arriola Montenegro, Manuel Alfredo | 7 oct | **15** | 30 oct | **18** |
-| Barraza Ratachi, John Svante | 16 oct | **14** | 13 nov | **17** |
-| Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct | **18** |
-| Espinoza Huallpa, Yanira Maritza | 16 oct | no se presentó | 30 oct | no se presentó |
-| Galarza Chumbe, Fabián Matías | 14 oct | **14** | 11 nov | **17** |
-| Gómez Puicán, Carlos Junior | 16 oct | **14** | 13 nov | **16** |
-| Grados Taco, William Brandon | 9 oct | **14** | 6 nov | **18** |
-| Mamani Vila, Dafne Andrea | 9 oct | no se presentó | 30 oct | no se presentó |
-| Olano Silva Nevado, David Julio | 9 oct | **14** | 4 nov | **18** |
-| Roque Tinta, Isis Milagros | 14 oct | **15** | 6 nov | **18** |
-| Saco Alvarado, Gabriel Andreas | 14 oct | **15** | 11 nov | **18** |
-| Vásquez García, Sofía Belén | 7 oct | **12** | 28 oct | **17** |
-| Ventura Meza, Alejandro Leone | 7 oct | **14** | 30 oct | **17** |
+| Estudiante | Fecha | **Exposición de tema** | Fecha | **Presentación final** | **Paper final** |
+|---|---|---|---|---|---|
+| Arriola Montenegro, Manuel Alfredo | 7 oct | **15** | 30 oct | **18** | **16** |
+| Barraza Ratachi, John Svante | 16 oct | **14** | 13 nov | **17** | **14** |
+| Chávez Unyen, Alvaro Marcelo | 7 oct | **14** | 28 oct | **18** | **11** |
+| Espinoza Huallpa, Yanira Maritza | 16 oct | no se presentó | 30 oct | no se presentó | no entregó |
+| Galarza Chumbe, Fabián Matías | 14 oct | **14** | 11 nov | **17** | **15** |
+| Gómez Puicán, Carlos Junior | 16 oct | **14** | 13 nov | **16** | **17** |
+| Grados Taco, William Brandon | 9 oct | **14** | 6 nov | **18** | **18** |
+| Mamani Vila, Dafne Andrea | 9 oct | no se presentó | 30 oct | no se presentó | no entregó |
+| Olano Silva Nevado, David Julio | 9 oct | **14** | 4 nov | **18** | **17** |
+| Roque Tinta, Isis Milagros | 14 oct | **15** | 6 nov | **18** | **14** |
+| Saco Alvarado, Gabriel Andreas | 14 oct | **15** | 11 nov | **18** | **18** |
+| Vásquez García, Sofía Belén | 7 oct | **12** | 28 oct | **17** | **17** |
+| Ventura Meza, Alejandro Leone | 7 oct | **14** | 30 oct | **17** | **10** |
 
-Una nota en blanco significa que esa exposición todavía no ocurre.
+El paper final se calificó con lo que estaba en `main` el jueves 26 de noviembre a las 22:00, con 2 horas de tolerancia.
 
 ## Participaciones
 
