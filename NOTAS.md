@@ -1,6 +1,6 @@
 # Notas — repositorios 2–6 y control de lectura
 
-**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 13 de octubre de 2026
+**Inteligencia Artificial y Modelamiento Económico — UP 2026-II** · actualizado el 30 de noviembre de 2026
 
 Escala 0–20. Cómo se evaluó, qué se penalizó y dónde se perdieron más puntos:
 [EVALUACION.md](EVALUACION.md).
@@ -19,7 +19,7 @@ Escala 0–20. Cómo se evaluó, qué se penalizó y dónde se perdieron más pu
 | Roque Tinta, Isis Milagros | 12 | 10 | 11 | 11 | 8 | 10.4 | **12.4** | **14** |
 | Saco Alvarado, Gabriel Andreas | 16 | 14 | 15 | 18 | 13 | 15.2 | **17.2** | **19** |
 | Vásquez García, Sofía Belén | 14 | 8 | 12 | 19 | 17 | 14.0 | **16.0** | **16** |
-| Ventura Meza, Alejandro Leone | 0 | 7 | 4 | 8 | 19 | 7.6 | **9.6** | **18** |
+| Ventura Meza, Alejandro Leone | 12 | 11 | 13 | 13 | 19 | 13.6 | **15.6** | **18** |
 
 - **Promedio con curva:** +2 puntos sobre el promedio de repositorios para todos, salvo quienes tienen promedio 0.
 - **Control de lectura:** ya incluye la curva de +3 (salvo quienes tienen 0) y el ajuste de +5 a quienes expusieron el 26 de agosto con solo 5–10 minutos.
